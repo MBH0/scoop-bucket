@@ -1,0 +1,14 @@
+{
+    "version": "0.0.0",
+    "description": "Multi-agent orchestration for Engram persistent memory",
+    "homepage": "https://github.com/MBH0/bett-code",
+    "license": "MIT",
+    "notes": "Placeholder manifest until the first goreleaser-driven release. The real manifest will be pushed by the release pipeline (.goreleaser.yaml in MBH0/bett-code). Windows binary distribution is currently held until publicly trusted Authenticode signing is provisioned.",
+    "url": "https://github.com/MBH0/bett-code/releases/download/v0.0.0/bett-ai-harness_0.0.0_windows_amd64.zip",
+    "hash": "PLACEHOLDER_SHA256_REPLACED_BY_GORELEASER",
+    "bin": "bett-ai-harness.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/MBH0/bett-code/releases/download/v$version/bett-ai-harness_$version_windows_amd64.zip"
+    }
+}
